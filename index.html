@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Branda</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="app">
+    <div class="progress-container">
+      <div class="progress-top">
+        <div class="progress-pill">
+          <div class="progress-pill-percentage" id="progressValue">20%</div>
+          <div class="progress-pill-track">
+            <div class="progress" id="progress"></div>
+          </div>
+        </div>
+      </div>
+      <div class="progress-header">
+        <div class="progress-labels">
+          <span class="step active" data-step="screen-register">Personal Info</span>
+          <span class="step" data-step="screen-selection">Contact Details</span>
+          <span class="step" data-step="screen-categories">Account Setup</span>
+          <span class="step" data-step="screen-otp">Security</span>
+        </div>
+      </div>
+    </div>
+    <!-- SCREEN 1 — REGISTER -->
+    <section class="screen active" id="screen-register">
+      <h1 class="logo">Branda</h1>
+      <div class="card">
+        <form id="registerForm">
+        <div class="status-bar">
+          <div class="status-left">9:41</div>
+          <div class="status-right">
+            <i class="fa-solid fa-signal"></i>
+            <i class="fa-solid fa-wifi"></i>
+           <i class="fa-solid fa-battery-full"></i>
+          </div>
+        </div>
+
+        <h2>Welcome to the only branding platform you will ever need</h2>
+        <br>
+        <h3>Create your account</h3><br>
+        <p class="small">
+          Have an account?
+          <a href="#" class="link">Sign in</a>
+        </p>
+        <br>
+        <h4>Contact information</h4>
+
+        <label class="field">
+          <span class="label-text">Full name</span>
+          <input type="text" placeholder="Full name" id="fullName" />
+          <span class="error" id="fullNameError"></span>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Email</span>
+          <input type="email" placeholder="Email" id="email" />
+          <span class="error" id="emailError"></span>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Phone number</span>
+          <input type="tel" placeholder="Phone number" id="phone" />
+          <span class="error" id="phoneError"></span>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Birthday</span>
+          <input type="date" placeholder="Birthday" id="birthday" />
+          <span class="error" id="birthdayError"></span>
+        </label>
+        <br>
+        <h5>Company information</h5>
+        <br>       
+        <label class="field">
+          <span class="label-text">Company name</span>
+          <input type="text" placeholder="Company name" id="companyName" />
+          <span class="error" id="companyNameError"></span>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Company address</span>
+          <input type="text" placeholder="Company address" id="companyAddress" />
+          <span class="error" id="companyAddressError"></span>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Country</span>
+          <select id="country">
+            <option>Nigeria</option>
+            <option>Ghana</option>
+            <option>UK</option>
+          </select>
+        </label><br>
+        <button id="createBtn" type="submit">Select industry &amp; create</button>
+      </div>
+     
+      <div class="feature">
+        <div class="feature-item">
+          <h4>Print &amp; order promotional products online</h4>
+          <p>Order bulk custom printed promotional products with sample options and flexible delivery to single or multiple locations. We offer local manufacturing by an experienced team for specialized projects.</p>
+        </div>
+
+        <div class="feature-item">
+          <h4>Set up your branding projects for the year</h4>
+          <p>Branda offers year-long branding projects in merchandizing, workspace design, web &amp; app development, media production, and PR. We accommodate your preferred delivery cycles and locations, with an assigned account manager to oversee your demands over time, for a business year and beyond.</p>
+        </div>
+      </div>
+      </form>
+    </section>
+
+    <!-- SCREEN 2 — SELECTION -->
+    <section class="screen" id="screen-selection">
+       
+      <header class="brand">
+        <h1>Branda</h1>
+      </header>
+
+      <div class="phone">
+          <section class="card">
+            <button type="button" onclick="goBack()" class="back-btn">← Back</button>
+            <div class="status-bar">
+              <div class="status-left">9:41</div>
+              <div class="status-right">
+                <i class="fa-solid fa-signal"></i>
+            <i class="fa-solid fa-wifi"></i>
+           <i class="fa-solid fa-battery-full"></i>
+              </div>
+            </div>
+
+            <h3>What industry are you disrupting?</h3>
+            <p class="hint">You can select more than one (max of 3) </p>
+
+            <div class="tags" id="industryTags">
+              <button type="button" class="tag">Travel</button>  
+              <button type="button" class="tag">Real Estate</button>
+               <button type="button" class="tag">Health care</button>
+                <button type="button" class="tag">Technology</button>
+                 <button type="button" class="tag">Religion</button>
+              <button type="button" class="tag">Event</button>
+              <button type="button" class="tag">Beauty</button>
+              <button type="button" class="tag">Automotive</button>
+              <button type="button" class="tag">Education</button>
+              <button type="button" class="tag">Financial services</button>
+              <button type="button" class="tag">Agriculture</button>
+              <button type="button" class="tag">Hospitality</button>
+              <button type="button" class="tag">Energy</button>
+              <button type="button" class="tag">Architecture & interior design</button>
+              <button type="button" class="tag">Telecommunications</button>
+              <button type="button" class="tag">Others</button>
+            </div>
+          </section>
+
+          <section class="card">
+            <h3>What branding services do you need most frequently?</h3>
+            <p class="hint">You can select more than one</p>
+
+            <div class="tags" id="serviceTags">
+              <button type="button" class="tag">Printing</button>
+              <button type="button" class="tag">Plain wears supply</button>
+              <button type="button" class="tag">UI/UX design</button>
+              <button type="button" class="tag">Promotional products supply</button>
+              <button type="button" class="tag">Web development</button>
+              <button type="button" class="tag">Application development</button>
+              <button type="button" class="tag">Work space design</button>
+              <button type="button" class="tag">Graphic design & Creative</button>
+              <button type="button" class="tag">Media production</button>
+              <button type="button" class="tag">Visual art & Painting</button>
+              <button type="button" class="tag">Writing & Translation</button>
+              <button type="button" class="tag">Others branding services</button>
+            </div>
+          </section>
+
+          <section class="card">
+            
+
+            <label class="field input-with-icon">
+            <span class="label-text">Password</span>
+            <input type="password" placeholder="Create a password" id="password" />
+            <button type="button" class="toggle-password" aria-label="Show password">
+              <svg class="icon icon-eye" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 5c-7 0-11 7-11 7s4 7 11 7 11-7 11-7-4-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/>
+                <circle cx="12" cy="12" r="2.5" fill="currentColor"/>
+              </svg>
+              <svg class="icon icon-eye-off" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" hidden>
+                <path fill="currentColor" d="M2 2l20 20-1.5 1.5L18 19.5C15.5 20.5 13 21 12 21c-7 0-11-7-11-7 1.7-3 5-5.5 9-6.5l-3.5-3.5L2 2zM12 7a5 5 0 0 1 5 5c0 .8-.2 1.6-.5 2.2l-1.6-1.6c.2-.4.4-.9.4-1.4a3 3 0 0 0-3-3c-.5 0-1 .2-1.4.4L9.8 8.5C10.4 8.2 11.1 8 12 8zm0 10c1.5 0 2.8-.6 3.7-1.5l-1.6-1.6C13.9 14.9 12.9 15 12 15a3 3 0 0 1-3-3c0-.9.1-1.9.4-2.7L7.8 7.8C6.9 8.7 6.3 10 6.3 11.5c0 2.8 2.2 5 5 5z"/>
+              </svg>
+            </button>
+          </label>
+          </section>
+
+          <section class="card">
+            <h3>What is your business type?</h3>
+
+            <label class="radio">
+              <input type="radio" name="type" value="startup" />
+              <span>Startup company</span>
+              <p>a young and innovative venture aiming to disrupt the
+                 market with a fresh and creative approach</p>
+            </label>
+
+            <label class="radio">
+              <input type="radio" name="type" value="multi" />
+              <span>Multi-national company</span>
+              <p>operates in multiple countries and possesses a global 
+                presence, delivering products and services on an 
+                international scale.</p>
+            </label>
+
+            <label class="radio">
+              <input type="radio" name="type" value="personal" />
+              <span>Personal brand</span>
+              <p>building a distinctive persona and establishing a 
+                strong connection with my audience through their 
+                content and expertise. eg influencer</p>
+            </label>
+
+            <label class="checkbox">
+              <input type="checkbox" id="consent" />
+              <span>
+                I consent to the collection and processing of my personal data in line with data regulations as described in the
+                <a href="#" class="link">Branda Privacy Policy</a>.
+              </span>
+            </label>
+          </section>
+
+          <div class="actions">
+            <button id="selectionNextBtn" class="cta" type="submit" disabled>
+                 <span class="btn-text">Create your account</span>
+                 <span class="loader" style="display:none;">Loading...</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-item">
+            <h4>Print &amp; order promotional products online</h4>
+            <p>Order bulk custom printed promotional products with sample options and flexible delivery to single or multiple locations. We offer local manufacturing by an experienced team for specialized projects.</p>
+          </div>
+
+          <div class="feature-item">
+            <h4>Set up your branding projects for the year</h4>
+            <p>Branda offers year-long branding projects in merchandizing, workspace design, web &amp; app development, media production, and PR. We accommodate your preferred delivery cycles and locations, with an assigned account manager to oversee your demands over time, for a business year and beyond.</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3 — CATEGORIES -->
+    <section class="screen" id="screen-categories">
+      <div class="card">
+        <button type="button" onclick="goBack()" class="back-btn">← Back</button>
+        <div class="status-bar">
+          <div class="status-left">9:41</div>
+          <div class="status-right">
+            <i class="fa-solid fa-signal"></i>
+            <i class="fa-solid fa-wifi"></i>
+           <i class="fa-solid fa-battery-full"></i>
+          </div>
+        </div>
+         <h1 class="title">Categories</h1>
+
+        <h3 class="brand-text">Brand anything, Anytime</h3>
+
+        <div class="grid">
+          <div class="cat">
+            <img src="images/printing-machine.svg" alt="printing" />
+            Printing
+          </div>
+          <div class="cat">
+            <img src="images/Plain wears.svg" alt="plain wears" />
+            Plain wears
+          </div>
+          <div class="cat">
+            <img src="images/Promotional products.svg" alt="promotional products" />
+            Promotional products
+          </div>
+          <div class="cat">
+            <img src="images/workspace.svg" alt="workspace" />
+            Workspace
+          </div>
+          <div class="cat">
+            <img src="images/web-development 1.svg" alt="web" />
+            Web development
+          </div>
+          <div class="cat">
+            <img src="images/App development.svg" alt="app" />
+            App development
+          </div>
+          <div class="cat">
+            <img src="images/public.svg" alt="public" />
+            Public relation
+          </div>
+          <div class="cat">
+            <img src="images/custom wears.svg" alt="custom" />
+            Custom wears
+          </div>
+          <div class="cat">
+            <img src="images/Office supplies.svg" alt="office" />
+            Office supplies
+          </div>
+          <div class="cat">
+            <img src="images/Artworks.svg" alt="art" />
+            Artworks
+          </div>
+          <div class="cat">
+            <img src="images/graphic-designer 1.svg" alt="graphic" />
+            Graphics design
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="viewmoreBtn" type="submit">
+            View more
+          </button>
+          <button id="categoriesNextBtn" type="submit">
+            Continue
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4 — OTP -->
+    <section class="screen" id="screen-otp">
+      <h1 class="logo">Branda</h1>
+      <div class="card">
+        <button type="button" onclick="goBack()" class="back-btn">← Back</button>
+        <div class="status-bar">
+          <div class="status-left">9:41</div>
+          <div class="status-right">
+            <i class="fa-solid fa-signal"></i>
+            <i class="fa-solid fa-wifi"></i>
+           <i class="fa-solid fa-battery-full"></i>
+          </div>
+        </div>
+        
+        <h2>Enter authentication code</h2>
+        <p class="progress-percent">90%</p>
+        <p class="subtitle">Enter the 4-digit that we have sent via your contact
+email
+         <span class="email">brandatoday@gmail.com</span>
+         </p>
+
+
+        <div class="otp">
+          <input maxlength="1" inputmode="numeric" />
+          <input maxlength="1" inputmode="numeric" />
+          <input maxlength="1" inputmode="numeric" />
+          <input maxlength="1" inputmode="numeric" />
+
+        </div>
+
+        <div class="login-week"> 
+            <input type="button" value="">
+            <p>Keep me Login for a Week</p>
+        </div>
+
+        <button id="verifyBtn" type="button">Verify email</button>
+        <button id="resendBtn" type="button" class="secondary">Resend code</button>
+      </div>
+    </section>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
